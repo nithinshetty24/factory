@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+     <script>
+function farmer(){
+    n=document.far.fname.value;
+    p=document.far.phno.value;
+    p1=document.far.pin.value;
+    r=document.far.bano.value;
+    e=document.far.bn.value;
+    t=document.far.fp.value;
+
+    if(n==""){
+        alert("Please Enter Farmer Name");
+        document.far.fname.focus();
+        return false;
+    }
+    else{
+        var exp=/^[a-zA-Z ]+$/;
+        if(!n.match(exp)){
+            alert("Name Should Be Alphabet");
+            document.far.fname.focus();
+            return false;
+        }
+    
+    }
+    if(p==""){
+        alert("Please Enter Contact Number");
+        document.far.phno.focus();
+        return false;
+    }
+    else{
+        var exp=/^[0-10]+$/;
+        if(!p.match(exp)){
+            alert("Password Should be digit");
+            document.far.phno.focus();
+            return false;
+        }
+        else{
+            if(p.length!=10){
+                alert("Number Should be Equal to 10 Digit");
+                document.far.phno.focus();
+                return false;
+            }
+        }
+    }
+    if(p1==""){
+        alert("Please Enter Pin Code");
+        document.far.pin.focus();
+        return false;
+    }
+    else{
+        var exp=/^[0-9]+$/;
+        if(!p1.match(exp)){
+            alert("Password Should be digit");
+            document.far.pin.focus();
+            return false;
+        }
+        else{
+            if(p.length!=6){
+                alert("Number Should be Equal to 6 Digit");
+                document.far.pin.focus();
+                return false;
+            }
+        }
+    }
+    if(r==""){
+        alert("Please Enter Pin Code");
+        document.far.bano.focus();
+        return false;
+    }
+    else{
+        var exp=/^[0-14]+$/;
+        if(!p1.match(exp)){
+            alert(" please Enter Bank Account Number");
+            document.far.bano.focus();
+            return false;
+        }
+        else{
+            if(p.length!=14){
+                alert("Number Should be Equal to 6 Digit");
+                document.fac.pin.focus();
+                return false;
+            }
+        }
+    }
+    if(e==""){
+        alert("Please Enter Bank Name");
+        document.far.bn.focus();
+        return false;
+    }
+    else{
+        var exp=/^[a-zA-Z ]+$/;
+        if(!n.match(exp)){
+            alert("Name Should Be Alphabet");
+            document.far.bn.focus();
+            return false;
+        }
+    
+
+    }
+    if(t==""){
+        alert("Please Create Your Password");
+        document.far.fp.focus();
+        return false;
+    }
+    else{
+        var exp=/^[0-9a-zA-Z ]+$/;
+        if(!n.match(exp)){
+            alert("Name Should Be Alphabet");
+            document.far.fp.focus();
+            return false;
+        }
+    
+    }
+
+    
+}
+
+</script>
+</head>
+<style>
+:root {
+    --primary-green: #2d5a27;
+    --accent-green: #4caf50;
+    --dark-text: #333;
+    --glass-bg: rgba(267, 255, 255, 0.9);
+}
+
+body {
+    margin: 0;
+position:relative;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     background-size: cover;
+display:block;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+img{
+width:300px;
+height:150px;
+
+
+}
+header {
+  background: linear-gradient(90deg, #2e8b57, #9acd32); 
+  padding: 20px;
+  text-align: center;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+footer {
+  background-color: #006400;
+  color: #f0f0f0;
+  text-align: center;
+  padding: 10px;
+  font-size: 12px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+
+.registration-container {
+    width: 100%;
+    max-width: 600px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+	text-align:left;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px pink;
+    margin: 30px;
+}
+
+
+h1 {
+    text-align: center;
+   
+ background:-webkit-linear-gradient(45deg, red, orange, brown, green, blue);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+
+    
+    margin-bottom: 10px;
+}
+
+
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--primary-green);
+    font-size: 0.85rem;
+}
+
+input, textarea, select {
+    width: 90%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box; 
+	border-color:var(--primary-green);
+   }
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--accent-green);
+}
+
+.button-group {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+	
+}
+
+button {
+    flex: 2
+  6  dz;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+	  cursor: pointer;
+	width:300px;
+    }
+
+.btn-register {
+    background:skyblue;
+    color:var(--primary-green);
+}
+.btn-register:hover{
+background:green;
+color:white;
+}
+
+
+.btn-clear {
+    background:skyblue;
+    color:var(--primary-green);
+}
+.btn-clear:hover{
+background:green;
+color:white;
+}
+.navbar {
+  display: flex;
+  justify-content: center;
+  background-color: #006400; 
+  position: relative;
+  z-index: 1000;
+}
+
+.navbar a {
+  color: #f0f0f0;
+  padding: 14px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  display: block;
+}
+
+.navbar a:hover {
+  background-color: #228b22; 
+  color: #fff176;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #2e8b57;
+  min-width: 160px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  z-index: 9999;
+}
+
+.dropdown-content a {
+  padding: 12px;
+  color: white;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #006400;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+
+</style>
+</head>
+<body background="sugar4.jpeg">
+<header>E-Factory
+            SugarCane Management System
+</header></div>
+
+<form method="post" action="farmer.php">
+    <div class="navbar">
+  <a href="neww.html">Home</a>
+  
+  
+    <a href="farmerlogin.php">Farmer</a>
+    
+  
+  
+    <a href="factorylogin.php">Factory</a>
+   
+  
+
+
+  <a href="emplogin.php">Employee</a>
+  
+  <a href="log.html">Admin</a>
+</div>
+    		     
+
+
+<center>
+    <div class="registration-container">
+	      
+        <form class="registration-form" method="post" action="farmer.php" name="far" >
+	            <h1>Farmer Registration</h1>
+	<center><img src="logo3.png"></center>
+
+		
+            
+            <div >
+              
+                <div class="input-group">
+                    <label>Farmer Name</label>
+                    <input type="text" name="fname" placeholder="Enter Your Name">
+                </div>
+
+                <div class="input-group">
+                    <label>Enter Address</label>
+                    <textarea placeholder="City, State/Province" rows="2" name="fl" required></textarea>
+                </div>
+
+		<div class="input-group">
+                    <label>Enter Contact No</label>
+                    <input type="number" name="phno" placeholder="10-digit code">
+                </div>
+
+
+                <div class="input-group">
+                    <label>Pincode</label>
+                    <input type="number" name="pin" placeholder="6-digit code">
+                </div>
+
+
+                <div class="input-group">
+                    <label>Number Of acres</label>
+                    <input type="number" name="acre" placeholder="Total Area" required>
+                </div>
+	<div class="input-group">
+                    <label>Enter Bank Account No</label>
+                    <input type="number" name="bano" placeholder="Account Number">
+                </div>
+	<div class="input-group">
+                    <label>Enter Bank Name </label>
+                    <input type="text" name="bn" placeholder="Bank Name">
+                </div>
+                <div class="input-group">
+                    <label>Create Password</label>
+                    <input type="text" name="fp" placeholder="ex..Abcd123">
+                </div>
+
+	
+
+            <div class="button-group">
+                <button type="submit" class="btn-register">Register Farmer</button>
+                <button type="reset" class="btn-clear">Clear</button>
+            </div>
+</div>
+</div>
+            <footer>
+  <span>Sugarcane Factory</span>
+</footer>
+</form>
+
+</body>
+</html>

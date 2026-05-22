@@ -1,0 +1,266 @@
+<html>
+<head>
+<title>Admin Login | Sugarcane Factory</title>
+
+
+<script>
+function login(){
+    n=document.admin.uname.value;
+    p=document.admin.pass.value;
+
+    if(n==""){
+        alert("Please Enter Username");
+        document.admin.uname.focus();
+        return false;
+    }
+    else{
+        var exp=/^[a-zA-Z ]+$/;
+        if(!n.match(exp)){
+            alert("Name Should Be Alphabet");
+            document.admin.uname.focus();
+            return false;
+        }
+    
+    }
+    if(p==""){
+        alert("Please Enter Password");
+        document.admin.pass.focus();
+        return false;
+    }
+    else{
+        var exp=/^[0-9]+$/;
+        if(!p.match(exp)){
+            alert("Password Should be digit");
+            document.admin.pass.focus();
+            return false;
+        }
+        else{
+            if(p.length!=5){
+                alert("Number Should be Equal to 5 Digit");
+                document.admin.pass.focus();
+                return false;
+            }
+        }
+    
+    }
+    if(n=='nithin' && p=='66666'){
+
+        alert("Valid Account");
+    }
+    else{
+        alert("Invalid Username or Password");
+        document.admin.uname.value="";
+        document.admin.pass.value="";
+        document.admin.uname.focus();
+        return false;
+    }
+
+
+}
+
+
+
+</script>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:url("sugar.jpg") no-repeat center center fixed;
+    background-size:cover;
+}
+
+/* DARK OVERLAY */
+.overlay{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.45);
+    z-index:1;
+}
+
+/* HEADER */
+.header-bar{
+    position:relative;
+    z-index:2;
+    background:#14532d;
+    color:white;
+    padding:18px 45px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 4px 15px rgba(0,0,0,0.25);
+}
+
+.header-bar h1{
+    font-size:24px;
+}
+
+.header-bar a{
+    background:white;
+    color:#14532d;
+    text-decoration:none;
+    padding:9px 22px;
+    border-radius:25px;
+    font-weight:bold;
+}
+
+.header-bar a:hover{
+    background:#dcfce7;
+}
+
+/* LOGIN CENTER */
+.login-container{
+    position:relative;
+    z-index:2;
+    min-height:calc(100vh - 75px);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.login-box{
+    width:400px;
+    background:white;
+    padding:38px;
+    border-radius:22px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.35);
+}
+
+.login-title{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.login-title h2{
+    color:#14532d;
+    font-size:30px;
+    margin-bottom:6px;
+}
+
+.login-title p{
+    color:#166534;
+    font-size:14px;
+}
+
+.input-group{
+    margin-bottom:20px;
+}
+
+.input-group label{
+    display:block;
+    color:#14532d;
+    font-weight:bold;
+    margin-bottom:8px;
+}
+
+.input-group input{
+    width:100%;
+    padding:13px;
+    border:1px solid #bbf7d0;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+}
+
+.input-group input:focus{
+    border-color:#16a34a;
+    box-shadow:0 0 0 3px #dcfce7;
+}
+
+.button-group{
+    margin-top:25px;
+}
+
+button{
+    width:100%;
+    padding:13px;
+    border:none;
+    border-radius:25px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    margin-bottom:12px;
+}
+
+.btn-login{
+    background:#14532d;
+    color:white;
+}
+
+.btn-login:hover{
+    background:#166534;
+}
+
+.btn-clear{
+    background:#ecfdf5;
+    color:#14532d;
+    border:1px solid #bbf7d0;
+}
+
+.btn-clear:hover{
+    background:#dcfce7;
+}
+
+.footer{
+    margin-top:18px;
+    text-align:center;
+    color:#166534;
+    font-size:13px;
+    font-weight:600;
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="header-bar">
+    <h1>Admin Login</h1>
+    <a href="neww.html">Home</a>
+</div>
+
+<div class="login-container">
+    <div class="login-box">
+
+        <div class="login-title">
+            <h2>E-Factory</h2>
+            <p>Sugarcane Management System</p>
+        </div>
+
+        <form method="post" action="adminwel.php" name="admin">
+            <div class="input-group">
+                <label>Username</label>
+                <input type="text" name="uname" placeholder="Enter Username">
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" name="pass" placeholder="Enter Password" required>
+            </div>
+
+            <div class="button-group">
+                <button type="submit" class="btn-login" onclick="return login();">Login to Portal</button>
+                <button type="reset" class="btn-clear">Clear Fields</button>
+            </div>
+        </form>
+
+        <div class="footer">
+            Sugarcane Factory Admin Panel
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

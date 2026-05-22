@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>E-Factory Sugarcane Management System</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Segoe UI, Arial, sans-serif;
+    background:#f2f5f2;
+}
+
+.topbar{
+    background:#14532d;
+    color:white;
+    padding:18px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:15px;
+    font-weight:500;
+}
+
+.nav a:hover{
+    color:#d9f99d;
+}
+
+.hero{
+    height:520px;
+    background:
+    linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+    url('sugar2.jpeg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:rgb(251, 251, 251);
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:12px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#b3f45a;
+    color:rgb(21, 3, 114);
+    padding:13px 30px;
+    border-radius:6px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#4d7c0f;
+}
+
+.section{
+    width:1050px;
+    margin:50px auto;
+}
+
+.section h2{
+    text-align:center;
+    color:#14532d;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:flex;
+    gap:25px;
+    justify-content:center;
+}
+
+.card{
+    width:240px;
+    background:white;
+    padding:25px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.12);
+}
+
+.card h3{
+    color:#14532d;
+}
+
+.card p{
+    color:#555;
+    font-size:14px;
+}
+
+footer{
+    background:#14532d;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+    <div class="logo">E-Factory Sugarcane</div>
+
+    <div class="nav">
+        <a href="neww.html">Home</a>
+        <a href="log.html">Admin</a>
+        <a href="factorylogin.php">Factory</a>
+        <a href="farmerlogin.php">Farmer</a>
+        <a href="trader_login.php">Trader</a>
+        <a href="public1.php">Public</a>
+    </div>
+</div>
+
+<div class="hero">
+    <div>
+        <h1>Sugarcane Management System</h1>
+        <p>Manage farmers, factories, traders, stock and product prices easily</p>
+        <a href="factorylogin.php" class="btn">Get Started</a>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Our Modules</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Farmer</h3>
+            <p>Farmer registration, sugarcane details and payment records.</p>
+        </div>
+
+        <div class="card">
+            <h3>Factory</h3>
+            <p>Factory manages stock, production, product prices and sales.</p>
+        </div>
+
+        <div class="card">
+            <h3>Trader</h3>
+            <p>Trader can view prices, buy products and check buying history.</p>
+        </div>
+
+        <div class="card">
+            <h3>Admin</h3>
+            <p>Admin manages approvals, users and complete system records.</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    Sugarcane Factory Management System
+</footer>
+
+</body>
+</html>
